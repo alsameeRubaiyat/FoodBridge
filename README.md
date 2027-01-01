@@ -108,7 +108,7 @@ food_donation_system/
 ## 4. Setup on Windows with XAMPP and VS Code
 
 ### Step 1 — Start MySQL
-
+  
 1. Open XAMPP Control Panel.
 2. Start **MySQL**. Start Apache too if you use phpMyAdmin through `http://localhost/phpmyadmin/`.
 3. Open phpMyAdmin.
